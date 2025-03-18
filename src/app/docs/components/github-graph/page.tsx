@@ -15,7 +15,7 @@ type PropDefinition = {
   description: string;
 };
 
-const infoCardProps: PropDefinition[] = [
+const GithubGraphProps: PropDefinition[] = [
   {
     prop: "username",
     type: "string",
@@ -113,7 +113,7 @@ export default async function GithubGraphPage() {
                 </div>
               </div>
               <div className="grid gap-6">
-                <PropTable title="<Github Graph />" props={infoCardProps} />
+                <PropTable title="<Github Graph />" props={GithubGraphProps} />
               </div>
             </div>
           </section>
